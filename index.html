@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Viernes 18 de diciembre | Hacienda Vargas | 11:00 a.m.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gran Fiesta de Promoción ARCANE · 2026">
+  <meta property="og:description" content="Viernes 18 de diciembre | Hacienda Vargas | 11:00 a.m.">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Promoción Arcane · 2026</title>
+  <link rel="icon" href="https://joseingenieros.edu.pe/wp-content/uploads/2023/08/cropped-transofrmer-4-32x32.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="locked">
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Invitación sellada">
+    <p class="intro-kicker">Una invitación especial</p>
+    <div class="envelope-wrap" aria-hidden="true">
+      <div class="envelope">
+        <div class="envelope-letter"><span>Con honor</span><i></i><span>y cariño</span></div>
+        <div class="seal"><strong><br>PROMOCIÓN ARCANE<br>2026</strong></div>
+      </div>
+    </div>
+    <button class="access-button" id="accessButton" type="button">ACCEDER</button>
+    <p class="intro-note">Una noche. Un logro. Un recuerdo para siempre.</p>
+  </section>
+
+  <div id="invitation" hidden>
+    <audio id="ambientMusic" src="invitacion.mp3" preload="auto" loop></audio>
+    <header class="site-header">
+      <a class="brand" href="#inicio">PROMOCIÓN ARCANE · 2026</a>
+      <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false"
+        aria-label="Reproducir música ambiental">
+        <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span id="musicLabel">MÚSICA · OFF</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Una noche para celebrar</p>
+          <h1 class="gold-text">Gran Fiesta<br>de Promoción</h1>
+          <p class="hero-subtitle">Una celebración para recordar,<br>un logro para compartir,<br>un futuro para
+            conquistar.</p>
+          <div class="hero-rule" aria-hidden="true"><span></span><b>✦</b><span></span></div>
+          <p class="hero-date">Viernes 18 de diciembre · 11:00 a.m.</p>
+        </div>
+        <a class="scroll-cue" href="#cuenta-regresiva">Descubre <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section countdown-section" id="cuenta-regresiva" aria-labelledby="countdown-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">La cuenta regresiva</p>
+            <h2 id="countdown-title">La noche se acerca</h2>
+          </div>
+          <div class="countdown" aria-label="Cuenta regresiva para el evento">
+            <div class="count-box"><strong id="days">00</strong><span>Días</span></div>
+            <div class="count-box"><strong id="hours">00</strong><span>Horas</span></div>
+            <div class="count-box"><strong id="minutes">00</strong><span>Minutos</span></div>
+            <div class="count-box"><strong id="seconds">00</strong><span>Segundos</span></div>
+          </div>
+          <p class="countdown-message" id="countdownMessage" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section event-section" id="evento" aria-labelledby="event-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Detalles de la velada</p>
+            <h2 id="event-title">Una cita inolvidable</h2>
+          </div>
+          <div class="event-grid">
+            <article class="event-card reveal"><span class="event-icon" aria-hidden="true">✦</span>
+              <h3>FECHA</h3>
+              <p>Viernes 18 de diciembre</p>
+            </article>
+            <article class="event-card reveal"><span class="event-icon" aria-hidden="true">◷</span>
+              <h3>HORA</h3>
+              <p>11:00 a.m.</p>
+            </article>
+            <article class="event-card reveal"><span class="event-icon" aria-hidden="true">⌖</span>
+              <h3>LUGAR</h3>
+              <p>Hacienda Vargas<br>Jr. Trujillo 1160</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section promotion-section" id="promocion" aria-labelledby="promotion-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">19 historias · un mismo orgullo</p>
+            <h2 id="promotion-title">Promoción Arcane</h2>
+            <p><em>Cada historia es única.<br>Cada esfuerzo cuenta.<br>Cada sueño construye nuestro futuro.</em></p>
+          </div>
+          <p class="promotion-intro">Más que compañeros, fuimos una familia que compartió experiencias, aprendizajes y
+            momentos inolvidables. Hoy celebramos juntos el cierre de una etapa y el inicio de nuevos caminos.</p>
+          <div class="students-grid" id="studentsGrid" aria-label="Integrantes de la promoción"></div>
+        </div>
+      </section>
+
+      <section class="section group-section" aria-labelledby="group-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Juntos en esta historia</p>
+            <h2 id="group-title">Un recuerdo para toda la vida</h2>
+          </div>
+          <figure class="group-photo-wrap reveal">
+            <!-- <img class="group-photo" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="Un grupo de amigos reunidos para celebrar" loading="lazy" decoding="async"> -->
+            <img class="group-photo"
+              src="images/grupo-noche.webp"
+              alt="Un grupo de amigos reunidos para celebrar" loading="lazy" decoding="async">
+          </figure>
+          <p class="group-caption">PROMOCIÓN 2026 · PARA SIEMPRE</p>
+        </div>
+      </section>
+
+      <section class="section memories-section" aria-labelledby="memories-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Pequeños instantes, grandes recuerdos</p>
+            <h2 id="memories-title">Galería de recuerdos</h2>
+          </div>
+          <div class="carousel-shell">
+            <div class="memory-track" id="memoryTrack" aria-label="Galería de recuerdos, desliza para explorar">
+              <figure class="memory-slide"><img
+                  src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                  alt="Salón preparado para una celebración especial" loading="lazy" decoding="async">
+                <figcaption>Una noche para celebrar</figcaption>
+              </figure>
+              <figure class="memory-slide">
+                <!-- <img
+                  src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                  alt="Amigos compartiendo un momento feliz" loading="lazy" decoding="async"> -->
+                <img
+                  src="images/grupo-dia.webp"
+                  alt="Amigos compartiendo un momento feliz" loading="lazy" decoding="async">
+                <figcaption>Amistades que se quedan</figcaption>
+              </figure>
+              <figure class="memory-slide">
+                <!-- <img
+                  src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                  alt="Grupo de amigos reunidos" loading="lazy" decoding="async"> -->
+                <img
+                  src="images/grupo-chicas-noche.webp"
+                  alt="Grupo de amigos reunidos" loading="lazy" decoding="async">
+                <figcaption>Momentos que nos unen</figcaption>
+              </figure>
+              <figure class="memory-slide">
+                <img
+                  src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                  alt="Celebración rodeada de luces cálidas" loading="lazy" decoding="async">
+                <figcaption>Brindemos por lo vivido</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" id="prevSlide" aria-label="Recuerdo anterior">‹</button>
+              <button type="button" id="pauseCarousel" aria-label="Pausar reproducción automática"
+                aria-pressed="false">Ⅱ</button>
+              <button type="button" id="nextSlide" aria-label="Siguiente recuerdo">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section location-section" id="ubicacion" aria-labelledby="location-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Te esperamos</p>
+            <h2 id="location-title">¿Cómo llegar?</h2>
+          </div>
+          <div class="location-card reveal">
+            <div class="location-pin" aria-hidden="true">⌖</div>
+            <h3>Hacienda Vargas</h3>
+            <p>Jr. Trujillo 1160</p>
+            <a class="map-link"
+              href="https://www.google.com/maps/place/Hacienda+Vargas/@-12.0467212,-75.2062963,17z/data=!4m14!1m7!3m6!1s0x910e97f6cd89f629:0xe9a708fe7da0e29f!2sHacienda+Vargas!8m2!3d-12.0467212!4d-75.2037214!16s%2Fg%2F11h6f44md0!3m5!1s0x910e97f6cd89f629:0xe9a708fe7da0e29f!8m2!3d-12.0467212!4d-75.2037214!16s%2Fg%2F11h6f44md0?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank" rel="noopener noreferrer">📍 &nbsp; VER UBICACIÓN EN GOOGLE MAPS</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="eyebrow">Hasta nuestra próxima historia</p>
+      <p class="thanks">Gracias por acompañarnos<br>en este momento tan especial.</p>
+      <p class="promo">PROMOCIÓN 2026</p>
+      <p class="memory">“Los recuerdos permanecen para siempre en nuestros corazones.”</p>
+      <p class="fine">CON CARIÑO · PROMOCIÓN 2026</p>
+    </footer>
+  </div>
+
+  <dialog id="studentDialog" aria-labelledby="modalName">
+    <button class="modal-close" id="closeDialog" type="button" aria-label="Cerrar">×</button>
+    <img class="modal-image" id="modalImage" src="" alt="">
+    <div class="modal-content">
+      <h2 id="modalName"></h2>
+      <p id="modalQuote"></p>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
